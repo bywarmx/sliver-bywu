@@ -1,0 +1,20 @@
+{
+  "name": "sliver-bywu",
+  "interface": {
+    "displayName": "SLIVER bywU"
+  },
+  "plugins": [
+    {
+      "name": "sliver-bywu",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sliver-bywu"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

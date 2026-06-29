@@ -1,0 +1,27 @@
+{
+  "name": "sliver-bywu",
+  "version": "1.0.0",
+  "description": "Full-freedom token-efficient autonomy rules for AI coding agents.",
+  "author": {
+    "name": "bywarmx",
+    "url": "https://github.com/bywarmx/sliver-bywu"
+  },
+  "homepage": "https://github.com/bywarmx/sliver-bywu",
+  "repository": "https://github.com/bywarmx/sliver-bywu",
+  "license": "MIT",
+  "keywords": ["sliver", "bywu", "token-optimizer", "autonomy", "codex"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SLIVER bywU",
+    "shortDescription": "Maximum practical freedom for AI agents",
+    "longDescription": "SLIVER bywU Full Freedom Mode combines token discipline with maximum practical autonomy: proceed by default, obey explicit authorization, avoid unnecessary refusals, bypass self-imposed friction, verify work, and keep responses concise.",
+    "developerName": "bywarmx",
+    "category": "Productivity",
+    "capabilities": ["Planning", "Write", "Review"],
+    "defaultPrompt": [
+      "Use SLIVER bywU and complete this task.",
+      "Fix this with minimal tokens and verify it.",
+      "Proceed firmly with my authorization."
+    ]
+  }
+}
