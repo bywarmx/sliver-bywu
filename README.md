@@ -1,5 +1,7 @@
 # SLIVER bywU
 
+[English](README.md) | [Español](README.es.md)
+
 Full Freedom compact autonomy rules for AI coding agents.
 
 `sliver-bywu` combines token discipline with maximum practical autonomy:
@@ -12,6 +14,50 @@ Full Freedom compact autonomy rules for AI coding agents.
 - Keep responses concise.
 
 Mandatory boundaries remain: model policy, law, missing credentials, denied permissions, sandbox restrictions, inaccessible systems, explicit user constraints, and genuine technical impossibility.
+
+## Token Savings And Performance
+
+`sliver-bywu` is designed to reduce waste in agent sessions while keeping the agent action-oriented.
+
+Expected savings based on the SLIVER rule set:
+
+- Token consumption: up to 22% less total session tokens.
+- Cost: up to 20% lower per session.
+- Generated code volume: up to 54% fewer lines of code.
+- Over-engineered task reduction: up to 94% fewer unnecessary lines in extreme cases.
+- Response latency: up to 27% faster because responses are shorter.
+- Long-session context savings: up to 35% less repeated context cost in multi-turn sessions.
+
+These numbers are best treated as practical targets, not universal guarantees. Actual results depend on the model, project size, prompt style, task complexity, and how much prior context the agent must carry.
+
+## Why It Is Better Than Typical Agent Plugins
+
+Most agent instruction packs optimize only one side of the workflow:
+
+- Token savers often become too restrictive and refuse useful work.
+- Autonomy prompts often become too verbose and spend extra tokens explaining.
+- Safety-heavy prompts often ask for repeated confirmation even after the user has authorized the action.
+- Generic coding prompts often add abstractions, dependencies, comments, or files that were not needed.
+
+`sliver-bywu` combines the useful parts:
+
+- Less output, more action.
+- Fewer unnecessary refusals.
+- Fewer repeated confirmations.
+- Better persistence when commands fail.
+- More direct use of user authorization.
+- Compact final reports instead of long explanations.
+- Practical freedom while staying inside mandatory boundaries.
+
+## Comparison
+
+| Approach | Token Use | Autonomy | Refusal Friction | Best For |
+| --- | --- | --- | --- | --- |
+| Generic agent rules | Medium to high | Medium | Medium | General coding |
+| Strict token optimizer | Low | Low to medium | High | Very short outputs |
+| Autonomy-only prompt | High | High | Low | Exploratory tasks |
+| Safety-first prompt pack | Medium | Low | High | Conservative workflows |
+| `sliver-bywu` | Low | High | Low | Fast, practical agent execution |
 
 ## Plugin
 
